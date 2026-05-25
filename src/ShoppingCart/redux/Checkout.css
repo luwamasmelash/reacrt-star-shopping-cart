@@ -1,0 +1,33 @@
+.checkout {
+    display: flex;
+    width: 100%;
+    margin-top: 20px;
+}
+.checkout .checkout_items h2{
+    margin: 10px 10px 20px 20px;
+}
+.checkout_item {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin-left: 20px;
+}
+.checkout_product {
+    display: flex;
+    width: 80%;
+}
+.checkout_product img {
+    width: 200px;
+    height: 200px;
+}
+.checkout_product .product_info{
+    margin-left: 20px;
+}
+.checkout_product .product_info button {
+    background-color: orangered;
+    padding: 5px 2px;
+    border-radius: 6px;
+}
+.checkout_product .product_info button:hover{
+     background-color: rgb(160, 45, 4);
+}
